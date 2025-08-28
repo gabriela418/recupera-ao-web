@@ -1,0 +1,30 @@
++31
+Lines changed: 31 additions & 0 deletions
+Original file line number	Diff line number	Diff line change
+@@ -0,0 +1,31 @@
+@import url('https://fonts.googleapis.com/css2?family=Chakra+Petch:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&display=swap');
+:root {
+    --cor-principal: #a200ff;
+    --cor-secundaria: #00d9ff;
+    --cor-destaque: #fc2be0a4;
+}
+body {
+    font-family: 'Chakra Petch', sans-serif;
+    color: var(--cor-principal);
+}
+h1, h2, h5 {
+    color: var(--cor-secundaria);
+    font-weight: 700;
+}
+.lead, .btn-link {
+    color: var(--cor-destaque);
+    font-weight: 700;
+}
+a, .btn-link:hover {
+    color: var(--cor-principal)
+}
+a:hover{
+    color: var(--cor-destaque);
+}a:hover{
+    color: var(--cor-destaque);
+}
